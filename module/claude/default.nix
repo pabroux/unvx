@@ -13,20 +13,6 @@
         };
       })
       files);
-
-  linkDir = directory: let
-    entries = builtins.readDir (./. + "/${directory}");
-  in
-    builtins.foldl' (
-      links: entry:
-        links
-        // (
-          if entries.${entry} == "directory"
-          then linkDir "${directory}/${entry}"
-          else linkFile ["${directory}/${entry}"]
-        )
-    ) {}
-    (builtins.attrNames entries);
 in {
   home.packages = [
     pkgs.claude-code
@@ -37,10 +23,7 @@ in {
     "claude-code"
   ];
 
-  home.file =
-    linkFile [
-      "settings.json"
-    ]
-    // linkDir "agents"
-    // linkDir "skills";
+  home.file = linkFile [
+    "settings.json"
+  ];
 }

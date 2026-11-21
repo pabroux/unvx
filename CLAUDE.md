@@ -83,10 +83,9 @@ If the module installs an unfree package, it declares that itself — `nixpkgs.c
 
 ### Dynamic Loading via `builtins.readDir`
 
-Three modules auto-wire files from directories — drop a file in the right place and it's picked up without editing `default.nix`:
+Two modules auto-wire files from directories — drop a file in the right place and it's picked up without editing `default.nix`:
 
 - **nvim**: Every `.lua` in `module/nvim/lua/plugins/` is symlinked to `~/.config/nvim/lua/plugins/`
-- **claude**: All files in `agents/` and nested `skills/<dir>/` are symlinked to `~/.config/claude/`
 - **brew**: Only imports `app/<cask>/default.nix` for casks that have a config subdirectory (`builtins.filter ... builtins.pathExists`)
 
 ### Git Hooks

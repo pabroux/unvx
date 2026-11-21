@@ -41,18 +41,9 @@
     ]
   },
   "enabledPlugins": {
-    "context7@claude-plugins-official": true,
-    "andrej-karpathy-skills@karpathy-skills": true,
     "cc-plugin-you-should-know@builtin": true
   },
-  "extraKnownMarketplaces": {
-    "karpathy-skills": {
-      "source": {
-        "source": "github",
-        "repo": "forrestchang/andrej-karpathy-skills"
-      }
-    }
-  },
+  "extraKnownMarketplaces": {},
   "sandbox": {
     "enabled": true,
     "failIfUnavailable": true,
@@ -80,6 +71,7 @@
     }
   },
   "tui": "fullscreen",
+  "theme": "dark",
   "autoMode": {
     "environment": [
       "$defaults"

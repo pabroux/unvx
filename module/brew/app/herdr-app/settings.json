@@ -7,5 +7,12 @@
   "font_ligatures": false,
   "minimum_contrast": 1,
   "font": "SF Mono",
-  "font_size": 11
+  "font_size": 11,
+  "layouts": {
+    "main": {
+      "pane_gaps": "4",
+      "space_marks": "color",
+      "helpers": "show"
+    }
+  }
 }

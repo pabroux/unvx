@@ -1,4 +1,5 @@
 gui:
+  commitGraphStyle: classic
   theme:
     activeBorderColor:
       - '#60f6ff'
